@@ -1,0 +1,29 @@
+header {
+    background-color: #6b4f3b;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.cafe-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    width: 50px;
+    border-radius: 20px 5px;
+}
+
+.header-navs {
+    display: flex;
+    gap: 30px;
+}
+
+.navlink {
+    font-size: 1.25rem;
+    color: #d8c2a3;
+    text-decoration: none;
+}

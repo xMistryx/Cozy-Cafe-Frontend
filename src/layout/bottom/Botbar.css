@@ -1,0 +1,4 @@
+.botbar {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,16 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  background-color: #fcf3eb;
+  color: #2e2e2e;
+  height: 100vh;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}  
+
+main {
+  max-width: 1500px;
+  margin: 0 auto;
+}

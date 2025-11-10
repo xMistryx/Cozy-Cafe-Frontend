@@ -1,0 +1,16 @@
+.socials {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-block: 5px;
+}
+
+i {
+    font-size: x-large;
+    color: #6b4f3b;
+}
+
+i:hover {
+    color: #d8c2a3;
+}

@@ -1,0 +1,38 @@
+.welcome {
+    padding-bottom: 9px;
+}
+
+.welcome, .welcome2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding-inline: 35px;
+}
+
+.spotlight {
+    width: 690px;
+    box-shadow: 10px 10px 15px #8a9a7b8a;
+}
+
+.welcome-text, .menu-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+    margin: 40px;
+    width: 690px;
+}
+
+.menu-btn {
+    background-color: #b7c5ab;
+    border-color: #b7c5ab;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+.home-vid {
+    width: 690px;
+    box-shadow: -10px -10px 15px #9b79617e;
+}
